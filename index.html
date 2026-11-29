@@ -1,0 +1,57 @@
+{% extends "base.html" %}
+{% block content %}
+<main>
+<section id="inicio" class="hero">
+  <div class="hero-text reveal">
+    <p class="kicker">Desenvolvimento web sob medida</p>
+    <h1>Sites que impõem <span class="grad">presença</span>.</h1>
+    <p class="lead">A Elvor cria sites rápidos, modernos e pensados para converter visitantes em clientes. Do primeiro rascunho ao site no ar, com acompanhamento de perto.</p>
+    <div class="cta">
+      <a class="btn primary" href="{{ url_for('orcamento') }}" target="_blank" rel="noopener">Solicitar meu site</a>
+      <a class="btn ghost" href="#como">Como funciona</a>
+    </div>
+  </div>
+  <div class="hero-art reveal"><div class="ring"></div><img src="{{ url_for('static', filename='img/logo-symbol.png') }}" alt=""></div>
+</section>
+
+<section id="como" class="sec">
+  <h2 class="reveal">Como funciona</h2>
+  <p class="sub reveal">Um processo simples, do pedido à publicação.</p>
+  <div class="grid steps">
+    <article class="card reveal"><b>01</b><h3>Você conta a ideia</h3><p>Preenche o formulário com o que precisa: tipo de site, funcionalidades e prazo.</p></article>
+    <article class="card reveal"><b>02</b><h3>Proposta e orçamento</h3><p>Entramos em contato pelo WhatsApp com a proposta, valores e cronograma.</p></article>
+    <article class="card reveal"><b>03</b><h3>Desenvolvimento</h3><p>Construímos o site e você acompanha cada etapa, pedindo ajustes no caminho.</p></article>
+    <article class="card reveal"><b>04</b><h3>Entrega e suporte</h3><p>Site publicado, testado e com suporte para o que vier depois.</p></article>
+  </div>
+</section>
+
+<section id="diferenciais" class="sec">
+  <h2 class="reveal">Diferenciais</h2>
+  <p class="sub reveal">O que você leva ao contratar a Elvor.</p>
+  <div class="grid feats">
+    <article class="card reveal"><h3>Design exclusivo</h3><p>Nada de template genérico: o visual é feito para a identidade da sua marca.</p></article>
+    <article class="card reveal"><h3>Responsivo de verdade</h3><p>Funciona bem no celular, tablet e computador.</p></article>
+    <article class="card reveal"><h3>Rápido e leve</h3><p>Código enxuto para carregar rápido e passar confiança.</p></article>
+    <article class="card reveal"><h3>Integração com WhatsApp</h3><p>Seus clientes chegam até você com um clique.</p></article>
+    <article class="card reveal"><h3>Painel e sistemas</h3><p>Quando precisa, vai além do site: cadastros, agendamentos e painéis administrativos.</p></article>
+    <article class="card reveal"><h3>Atendimento próximo</h3><p>Você fala direto com quem desenvolve o seu projeto.</p></article>
+  </div>
+</section>
+
+<section id="faq" class="sec narrow">
+  <h2 class="reveal">Perguntas frequentes</h2>
+  <details class="reveal"><summary>Quanto tempo leva para ficar pronto?</summary><p>Depende do tamanho e das funcionalidades. O prazo é combinado no orçamento, antes de começar.</p></details>
+  <details class="reveal"><summary>Como funciona o pagamento?</summary><p>Os valores e a forma de pagamento são definidos na proposta, de acordo com o projeto.</p></details>
+  <details class="reveal"><summary>Posso pedir alterações durante o desenvolvimento?</summary><p>Sim. Você acompanha o andamento e pode solicitar ajustes ao longo do processo.</p></details>
+  <details class="reveal"><summary>O site funciona no celular?</summary><p>Sim, todos os sites são desenvolvidos para se adaptar a qualquer tamanho de tela.</p></details>
+  <details class="reveal"><summary>Vocês fazem sistemas além de sites?</summary><p>Fazemos. Painéis administrativos, cadastros e sistemas sob medida podem ser incluídos no projeto.</p></details>
+</section>
+
+<section id="suporte" class="sec">
+  <div class="support card reveal">
+    <div><h2>Suporte</h2><p class="sub">Dúvidas ou precisa de ajuda com um projeto? Fale direto com a gente.</p></div>
+    <a class="btn primary" href="https://wa.me/{{ wa }}" target="_blank" rel="noopener">Chamar no WhatsApp</a>
+  </div>
+</section>
+</main>
+{% endblock %}

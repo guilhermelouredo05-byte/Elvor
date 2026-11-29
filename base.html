@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{% block title %}Elvor — Sites que impõem presença{% endblock %}</title>
+<meta name="description" content="A Elvor cria sites rápidos, modernos e sob medida para o seu negócio.">
+<meta name="theme-color" content="#050505">
+<link rel="icon" href="{{ url_for('static', filename='img/favicon.png') }}">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Orbitron:wght@500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+<canvas id="bg" aria-hidden="true"></canvas>
+<header class="top">
+  <a class="brand" href="{{ url_for('home') }}"><img src="{{ url_for('static', filename='img/logo-full.png') }}" alt="Elvor"></a>
+  <nav id="menu">
+    {% set h = url_for('home') %}
+    <a href="{{ h }}#inicio">Início</a><a href="{{ h }}#como">Como funciona</a>
+    <a href="{{ h }}#diferenciais">Diferenciais</a><a href="{{ h }}#faq">FAQ</a><a href="{{ h }}#suporte">Suporte</a>
+  </nav>
+  <button id="burger" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span><span></span></button>
+</header>
+<div id="veil"></div>
+{% block content %}{% endblock %}
+<footer><span>© 2026 Elvor. Todos os direitos reservados.</span></footer>
+<script src="{{ url_for('static', filename='js/main.js') }}" defer></script>
+</body>
+</html>
