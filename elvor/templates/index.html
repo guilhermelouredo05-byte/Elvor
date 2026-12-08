@@ -38,6 +38,64 @@
   </div>
 </section>
 
+<section id="planos" class="sec">
+<h2 class="reveal">Planos mensais</h2>
+<p class="sub reveal">Escolha o acompanhamento ideal para o seu site. Domínio e hospedagem incluídos em todos os planos.</p>
+<div class="grid planos">
+<article class="card plan reveal">
+<img src="{{ url_for('static', filename='img/planos/plano-essencial.jpg') }}" alt="Plano Essencial — R$ 79,90 por mês">
+<div class="plan-body">
+<h3>Essencial</h3>
+<p class="price">R$ 79,90 <small>/mês</small></p>
+<ul class="plan-list">
+<li>Hospedagem incluída</li>
+<li>Domínio .com.br configurado</li>
+<li>SSL / HTTPS</li>
+<li>1 atualização de conteúdo por mês</li>
+<li>Backup e suporte por WhatsApp</li>
+</ul>
+<p class="garantia"><b>3 meses de garantia</b> por site.</p>
+<a class="btn primary" href="{{ url_for('orcamento') }}">Quero o Essencial</a>
+</div>
+</article>
+<article class="card plan reveal">
+<img src="{{ url_for('static', filename='img/planos/plano-profissional.jpg') }}" alt="Plano Profissional — R$ 149,90 por mês">
+<div class="plan-body">
+<span class="badge">Mais escolhido</span>
+<h3>Profissional</h3>
+<p class="price">R$ 149,90 <small>/mês</small></p>
+<ul class="plan-list">
+<li>Tudo do Essencial</li>
+<li>3 atualizações por mês</li>
+<li>1 hora de alterações por mês</li>
+<li>Backup semanal</li>
+<li>Analytics e SEO básico</li>
+<li>Suporte prioritário</li>
+</ul>
+<p class="garantia"><b>3 meses de garantia</b> por site.</p>
+<a class="btn primary" href="{{ url_for('orcamento') }}">Quero o Profissional</a>
+</div>
+</article>
+<article class="card plan reveal">
+<img src="{{ url_for('static', filename='img/planos/plano-premium.jpg') }}" alt="Plano Premium — R$ 249,90 por mês">
+<div class="plan-body">
+<h3>Premium</h3>
+<p class="price">R$ 249,90 <small>/mês</small></p>
+<ul class="plan-list">
+<li>Tudo do Profissional</li>
+<li>5 atualizações por mês</li>
+<li>2 horas de alterações por mês</li>
+<li>Relatório mensal</li>
+<li>Revisão de desempenho</li>
+</ul>
+<p class="garantia"><b>3 meses de garantia</b> por site.</p>
+<a class="btn primary" href="{{ url_for('orcamento') }}">Quero o Premium</a>
+</div>
+</article>
+</div>
+<p class="sub reveal" style="margin-top:22px">3 meses de garantia por site após a entrega, para defeitos de programação. Depois da garantia, sem plano mensal, cada alteração é cobrada por fora — valor combinado no orçamento. Com plano mensal, as alterações entram no limite de horas do plano.</p>
+</section>
+
 <section id="faq" class="sec narrow">
   <h2 class="reveal">Perguntas frequentes</h2>
   <details class="reveal"><summary>Quanto tempo leva para ficar pronto?</summary><p>Depende do tamanho e das funcionalidades. O prazo é combinado no orçamento, antes de começar.</p></details>

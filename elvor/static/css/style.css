@@ -73,3 +73,14 @@ code{background:#ffffff14;padding:2px 6px;border-radius:6px}
  body.menu-open #burger span:nth-child(2){opacity:0}body.menu-open #burger span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}html{scroll-behavior:auto}}
+.planos{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.plan{padding:0;overflow:hidden}
+.plan img{width:100%;display:block}
+.plan-body{padding:24px 28px 28px}
+.plan-body .price{font-size:1.4rem;font-weight:700;margin:6px 0 14px}
+.plan-body .price small{font-size:.85rem;color:var(--mut);font-weight:400}
+.plan-list{list-style:none;padding:0;display:grid;gap:8px;color:var(--mut);font-size:.95rem;margin-bottom:16px}
+.plan-list li::before{content:"✓ ";color:#fff}
+.garantia{color:var(--mut);font-size:.95rem;border-top:1px solid #ffffff1a;padding-top:14px;margin-bottom:18px}
+.garantia b{color:#fff}
+.badge{display:inline-block;background:#fff;color:#000;font-weight:700;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;padding:6px 12px;border-radius:999px;margin-bottom:10px}
